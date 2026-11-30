@@ -4,6 +4,8 @@
  * instead of hand-written HTML:
  *  - #fullGallery on gallery.html: the entire database, newest first
  *  - #recentWorks on index.html: the 6 most recently added paintings
+ *  - #portfolioList on portfolio.html: paintings marked `portfolio: true`
+ *  - #availableList on availablepieces.html: paintings marked `forSale: true`
  */
 $(document).ready(function() {
 
@@ -53,6 +55,73 @@ $(document).ready(function() {
     if ($recentWorks.length) {
         var recentFileNames = Object.keys(artDatabase).slice(-3).reverse();
         renderGrid($recentWorks, recentFileNames);
+    }
+
+    // Detail list used by portfolio.html and availablepieces.html: every painting
+    // matching `include`, newest first. Each row is the image on the left (click
+    // to open the lightbox) and its details (title, size, date, award, purchase
+    // info) on the right. Shows `emptyMessage` if nothing matches.
+    function renderDetailList($container, include, emptyMessage) {
+        var fileNames = Object.keys(artDatabase).filter(function(fileName) {
+            return include(artDatabase[fileName]);
+        }).reverse();
+
+        if (!fileNames.length) {
+            $container.append($('<p class="text-center"></p>').text(emptyMessage));
+            return;
+        }
+
+        fileNames.forEach(function(fileName) {
+            var art = artDatabase[fileName];
+            var $row = $('<div class="row portfolio-item"></div>');
+
+            var $link = $('<a class="portfolio-image" href="#" data-toggle="modal" data-target="#lightboxModal"></a>').attr('data-filename', fileName);
+            $link.append($('<img>').attr('src', art.thumb || art.image).attr('alt', art.title).attr('loading', 'lazy').attr('decoding', 'async'));
+            $link.append($('<span class="title sr-only"></span>').text(art.title));
+            $row.append($('<div class="col-sm-5"></div>').append($link));
+
+            var $details = $('<div class="col-sm-7 portfolio-details"></div>');
+            $details.append($('<h3></h3>').text(art.title));
+            var $info = $('<ul class="list-unstyled"></ul>');
+            if (art.size) {
+                $info.append($('<li></li>').append('<strong>Dimensions:</strong> ').append(document.createTextNode(art.size)));
+            }
+            if (art.date) {
+                $info.append($('<li></li>').append('<strong>Date painted:</strong> ').append(document.createTextNode(art.date)));
+            }
+            if (art.award && art.award !== "No current information") {
+                $info.append($('<li></li>').append('<strong>Awards &amp; shows:</strong> ').append(document.createTextNode(art.award)));
+            }
+            if (art.forSale) {
+                var $sale = $('<li></li>').append('<strong>Available for purchase</strong>');
+                if (/^https?:\/\//.test(art.buyAt)) {
+                    $sale.append(' &ndash; ').append($('<a target="_blank" rel="noopener">Buy here</a>').attr('href', art.buyAt));
+                } else if (art.buyAt) {
+                    $sale.append(' at ').append(document.createTextNode(art.buyAt));
+                }
+                $info.append($sale);
+            }
+            $details.append($info);
+            $row.append($details);
+
+            $container.append($row);
+        });
+    }
+
+    // Portfolio: paintings with `portfolio: true`
+    var $portfolioList = $('#portfolioList');
+    if ($portfolioList.length) {
+        renderDetailList($portfolioList, function(art) {
+            return art.portfolio === true;
+        }, "No pieces in the portfolio yet.");
+    }
+
+    // Available pieces: paintings with `forSale: true`
+    var $availableList = $('#availableList');
+    if ($availableList.length) {
+        renderDetailList($availableList, function(art) {
+            return art.forSale === true;
+        }, "No pieces are currently available. Check back soon!");
     }
 
     // Masonry packing for #fullGallery only: sizes each item's CSS grid row-span

@@ -2,7 +2,17 @@
  * art-database.js
  * Single source of truth for painting metadata: title, image, date,
  * size, and award/ownership info. Used by modal-handler.js (award text),
- * gallery.html (full gallery), and index.html (recent works).
+ * gallery.html (full gallery), index.html (recent works), and
+ * portfolio.html (pieces with `portfolio: true`).
+ *
+ * `portfolio` controls whether a painting is listed on portfolio.html.
+ * Set it to true to show the piece there, false to leave it off.
+ *
+ * `forSale` marks a painting as available to buy (true/false).
+ * `buyAt` is where to buy it: either a link (starting with http) that
+ * becomes a "Buy" link, or the name of the gallery it's currently in.
+ * Pieces with forSale: true are listed on availablepieces.html, and the
+ * purchase info also shows on portfolio.html and in the lightbox.
  *
  * `image` is the full-resolution original, used by the modal/lightbox.
  * `thumb` is a small, compressed copy (assets/Art/thumbs/) used only for
@@ -19,7 +29,10 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/NotInMySubway.jpg",
         date: "October 18, 2025",
         size: "20\"x16\"",
-        award: "This painting was gifted and is now privately owned"
+        award: "Shown in Curatone 'Colors 2026' Exhibition. This painting is now privately owned",
+        portfolio: true,
+        forSale: false,
+        buyAt: ""
     },
     "GalaxyInGloss.png": {
         title: "A Galaxy in Gloss",
@@ -27,7 +40,10 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/GalaxyInGloss.jpg",
         date: "October 27, 2025",
         size: "20\"x16\"",
-        award: "This painting sold for $50 USD and is now privately owned"
+        award: "This painting sold for $50 USD and is now privately owned",
+        portfolio: false,
+        forSale: false,
+        buyAt: ""
     },
     "AGrassyBlend.png": {
         title: "A Grassy Blend",
@@ -35,7 +51,10 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/AGrassyBlend.jpg",
         date: "October 27, 2025",
         size: "14\"x11\"",
-        award: "This painting sold for $100 USD and is now privately owned"
+        award: "This painting sold for $100 USD and is now privately owned",
+        portfolio: false,
+        forSale: false,
+        buyAt: ""
     },
     "Violence.png": {
         title: "Violence",
@@ -43,7 +62,10 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/Violence.jpg",
         date: "October 28, 2025",
         size: "14\"x11\"",
-        award: "No current information"
+        award: "No current information",
+        portfolio: false,
+        forSale: false,
+        buyAt: ""
     },
     "Poison.png": {
         title: "Poison",
@@ -51,7 +73,10 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/Poison.jpg",
         date: "October 28, 2025",
         size: "14\"x11\"",
-        award: "No current information"
+        award: "No current information",
+        portfolio: false,
+        forSale: false,
+        buyAt: ""
     },
     "Blood.png": {
         title: "Blood",
@@ -59,7 +84,10 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/Blood.jpg",
         date: "October 28, 2025",
         size: "14\"x11\"",
-        award: "No current information"
+        award: "No current information",
+        portfolio: false,
+        forSale: false,
+        buyAt: ""
     },
     "Depression.png": {
         title: "Depression",
@@ -67,7 +95,10 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/Depression.jpg",
         date: "October 28, 2025",
         size: "14\"x11\"",
-        award: "No current information"
+        award: "No current information",
+        portfolio: false,
+        forSale: false,
+        buyAt: ""
     },
     "ConfettiConnections.png": {
         title: "Confetti Connections",
@@ -75,7 +106,10 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/ConfettiConnections.jpg",
         date: "November 1, 2025",
         size: "30\"x40\"",
-        award: "This painting sold for $75 USD and is now privately owned"
+        award: "This painting sold for $75 USD and is now privately owned",
+        portfolio: false,
+        forSale: false,
+        buyAt: ""
     },
     "HollowSoul.png": {
         title: "Hollow Soul",
@@ -83,7 +117,10 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/HollowSoul.jpg",
         date: "November 19, 2025",
         size: "36\"x26\"",
-        award: "Privately owned"
+        award: "Privately owned",
+        portfolio: false,
+        forSale: false,
+        buyAt: ""
     },
     "ChildsPlay.png": {
         title: "Child's Play",
@@ -91,7 +128,10 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/ChildsPlay.jpg",
         date: "January 14, 2026",
         size: "20\"x20\"",
-        award: "Shown in Colors of Humanity Art Gallery' 'Wet Paint' Exhibition."
+        award: "Shown in Colors of Humanity Art Gallery 'Wet Paint' Exhibition. Finalist award in Teravarna 17th Abstract 2026 Exhibition.",
+        portfolio: true,
+        forSale: false,
+        buyAt: ""
     },
     "MutedShine.png": {
         title: "Muted Shine",
@@ -99,7 +139,10 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/MutedShine.jpg",
         date: "January 18, 2026",
         size: "20\"x16\"",
-        award: "No current information"
+        award: "No current information",
+        portfolio: false,
+        forSale: false,
+        buyAt: ""
     },
     "SpillGloss.png": {
         title: "Spill a Little in the Gloss",
@@ -107,7 +150,10 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/SpillGlass.jpg",
         date: "August 6, 2026",
         size: "14\"x18\"",
-        award: "Shown in Colors of Humanity Art Gallery' 'Wet Paint' Exhibition."
+        award: "Shown in Colors of Humanity Art Gallery 'Wet Paint' Exhibition.",
+        portfolio: true,
+        forSale: false,
+        buyAt: ""
     },
     "Conflict.png": {
         title: "Conflict",
@@ -115,7 +161,10 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/Conflict.jpg",
         date: "August 6, 2026",
         size: "16\"x20\"",
-        award: "No current information"
+        award: "No current information",
+        portfolio: false,
+        forSale: false,
+        buyAt: ""
     },
     "MutedGlass.png": {
         title: "Muted Glass",
@@ -123,7 +172,10 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/MutedGlass.jpg",
         date: "August 6, 2026",
         size: "20\"x16\"",
-        award: "No current information"
+        award: "No current information",
+        portfolio: false,
+        forSale: false,
+        buyAt: ""
     },
     "BrokenSpires.png": {
         title: "Broken Spires",
@@ -131,7 +183,10 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/Spires.jpg",
         date: "August 6, 2026",
         size: "20\"x16\"",
-        award: "No current information"
+        award: "No current information",
+        portfolio: false,
+        forSale: false,
+        buyAt: ""
     },
     "BridgesUnbroken.png": {
         title: "Bridges Unbroken",
@@ -139,7 +194,10 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/BridgesUnbroken.jpg",
         date: "August 6, 2026",
         size: "20\"x16\"",
-        award: "No current information"
+        award: "No current information",
+        portfolio: false,
+        forSale: false,
+        buyAt: ""
     },
     "AMatch.png": {
         title: "A Match",
@@ -147,7 +205,10 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/AMatch.jpg",
         date: "August 6, 2026",
         size: "20\"x16\"",
-        award: "No current information"
+        award: "No current information",
+        portfolio: false,
+        forSale: false,
+        buyAt: ""
     },
     "DarkDistricts.png": {
         title: "Dark Districts",
@@ -155,7 +216,10 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/DarkDistricts.jpg",
         date: "August 6, 2026",
         size: "16\"x20\"",
-        award: "No current information"
+        award: "Honorable Mention award in Teravarna 15th Open 2026 Exhibition.",
+        portfolio: false,
+        forSale: false,
+        buyAt: ""
     },
     "Comics.png": {
         title: "Comics",
@@ -163,7 +227,10 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/Comics.jpg",
         date: "August 13, 2026",
         size: "20\"x16\"",
-        award: "No current information"
+        award: "Finalist award in Teravarna 17th Abstract 2026 Exhibition.",
+        portfolio: true,
+        forSale: false,
+        buyAt: ""
     },
     "OilSpill.png": {
         title: "Oil Spill",
@@ -171,7 +238,10 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/OilSpill.jpg",
         date: "August 13, 2026",
         size: "16\"x20\"",
-        award: "No current information"
+        award: "No current information",
+        portfolio: false,
+        forSale: false,
+        buyAt: ""
     },
     "MixedFeelings.png": {
         title: "Mixed Feelings",
@@ -179,7 +249,10 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/MixedFeelings.jpg",
         date: "August 13, 2026",
         size: "7\"x5\"",
-        award: "No current information"
+        award: "Currently showing at Gallery North Setauket, NY",
+        portfolio: true,
+        forSale: false,
+        buyAt: ""
     },
     "WrongImpressions.png": {
         title: "Wrong Impressions",
@@ -187,7 +260,10 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/WrongImpressions.jpg",
         date: "August 13, 2026",
         size: "20\"x16\"",
-        award: "No current information"
+        award: "No current information",
+        portfolio: false,
+        forSale: false,
+        buyAt: ""
     },
     "LinesLikeDots.png": {
         title: "Lines Like Dots",
@@ -195,7 +271,10 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/LinesLikeDots.jpg",
         date: "August 13, 2026",
         size: "16\"x20\"",
-        award: "No current information"
+        award: "No current information",
+        portfolio: false,
+        forSale: false,
+        buyAt: ""
     },
     "GalaxyInFlames.png": {
         title: "Galaxy In Flames",
@@ -203,15 +282,76 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/GalaxyInFlames.jpg",
         date: "August 13, 2026",
         size: "20\"x16\"",
-        award: "This painting sold for $300 USD and is now privately owned"
+        award: "This painting sold for $300 USD and is now privately owned",
+        portfolio: false,
+        forSale: false,
+        buyAt: ""
     },
     "Drip32.png": {
         title: "Drip 32",
         image: "assets/Art/Drip32.png",
         thumb: "assets/Art/thumbs/Drip32.jpg",
         date: "August 13, 2026",
+        size: "16\"x12\"",
+        award: "No current information",
+        portfolio: false,
+        forSale: false,
+        buyAt: ""
+    },
+    "SurfingStars.png": {
+        title: "Surfing Stars",
+        image: "assets/Art/SurfingStars.png",
+        thumb: "assets/Art/thumbs/SurfingStars.jpg",
+        date: "September 25, 2026",
         size: "?\"x?\"",
-        award: "No current information"
+        award: "No current information",
+        portfolio: false,
+        forSale: false,
+        buyAt: ""
+    },
+    "LeadAway.png": {
+        title: "Lead Away",
+        image: "assets/Art/LeadAway.png",
+        thumb: "assets/Art/thumbs/LeadAway.jpg",
+        date: "September 25, 2026",
+        size: "?\"x?\"",
+        award: "No current information",
+        portfolio: false,
+        forSale: false,
+        buyAt: ""
+    },
+    "Sandbar.png": {
+        title: "Sandbar",
+        image: "assets/Art/Sandbar.png",
+        thumb: "assets/Art/thumbs/Sandbar.jpg",
+        date: "November 19, 2026",
+        size: "?\"x?\"",
+        award: "No current information",
+        portfolio: false,
+        forSale: false,
+        buyAt: ""
+    },
+    "DarkerWaters.png": {
+        title: "Darker Waters",
+        image: "assets/Art/DarkerWaters.png",
+        thumb: "assets/Art/thumbs/DarkerWaters.jpg",
+        date: "November 19, 2026",
+        size: "?\"x?\"",
+        award: "This painting is privately owned",
+        portfolio: false,
+        forSale: false,
+        buyAt: ""
+    },
+    "StarLiner.png": {
+        title: "StarLiner",
+        image: "assets/Art/StarLiner.png",
+        thumb: "assets/Art/thumbs/StarLiner.jpg",
+        date: "November 19, 2026",
+        size: "?\"x?\"",
+        award: "No current information",
+        portfolio: false,
+        forSale: false,
+        buyAt: ""
     }
     
 };

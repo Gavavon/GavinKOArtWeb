@@ -842,6 +842,64 @@ footer.entry-meta .meta-in {
     max-width: 1080px;
   }
 }
+/* Sidebar
+/////////////////////////////////////////////////////////////////////*/
+.sidebar .widget {
+  margin-bottom: 30px;
+}
+.sidebar .widget h4 {
+  text-transform: uppercase;
+  border-bottom: 1px solid #e5e5e5;
+  padding-bottom: 8px;
+  margin-bottom: 12px;
+}
+.sidebar .widget ul {
+  list-style: none;
+  padding-left: 0;
+}
+.sidebar .widget ul li {
+  padding: 4px 0;
+}
+@media (min-width: 992px) {
+  .sidebar-left {
+    border-right: 1px solid #e5e5e5;
+    padding-right: 25px;
+  }
+  .sidebar-right {
+    border-left: 1px solid #e5e5e5;
+    padding-left: 25px;
+  }
+}
+/* Portfolio
+/////////////////////////////////////////////////////////////////////*/
+.portfolio-item {
+  margin-bottom: 30px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #e5e5e5;
+}
+.portfolio-image {
+  display: block;
+  cursor: pointer;
+}
+.portfolio-image img {
+  width: 100%;
+  height: auto;
+  transition: opacity 0.2s;
+}
+.portfolio-image:hover img {
+  opacity: 0.85;
+}
+.portfolio-details h3 {
+  margin-top: 0;
+}
+.portfolio-details li {
+  margin-bottom: 8px;
+}
+@media (max-width: 767px) {
+  .portfolio-details {
+    margin-top: 15px;
+  }
+}
 
 /*********************************************************************
 
@@ -932,6 +990,13 @@ body.dark-mode .thumbnail .cover {
 }
 
 /* Footer (Adjusting to blend better with dark mode) */
+body.dark-mode .sidebar .widget h4,
+body.dark-mode .sidebar-left,
+body.dark-mode .sidebar-right,
+body.dark-mode .portfolio-item {
+  border-color: #333333;
+}
+
 body.dark-mode #footer {
   background: #0a0a0a;
 }

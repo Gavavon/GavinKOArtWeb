@@ -47,6 +47,17 @@ $(document).ready(function() {
         $modal.find('#lightboxTitle').text(imageTitle); // Inject the dynamic title
         $modal.find('#lightboxDetails').text(detailsText);
         $modal.find('#lightboxText').text(awardText);
+
+        // Purchase info: a "Buy here" link if buyAt is a URL, otherwise the gallery name
+        var $sale = $modal.find('#lightboxSale').empty();
+        if (artEntry && artEntry.forSale) {
+            $sale.text('Available for purchase');
+            if (/^https?:\/\//.test(artEntry.buyAt)) {
+                $sale.append(' &ndash; ').append($('<a target="_blank" rel="noopener" style="color: #e93675;">Buy here</a>').attr('href', artEntry.buyAt));
+            } else if (artEntry.buyAt) {
+                $sale.append(document.createTextNode(' at ' + artEntry.buyAt));
+            }
+        }
     });
 
     // Clear the modal content when it closes so it resets cleanly
@@ -56,5 +67,6 @@ $(document).ready(function() {
         $modal.find('#lightboxTitle').text('Award Information'); // Reset the title
         $modal.find('#lightboxDetails').text('');
         $modal.find('#lightboxText').text('');
+        $modal.find('#lightboxSale').empty();
     });
 });
