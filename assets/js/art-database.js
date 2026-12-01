@@ -112,7 +112,7 @@ var artDatabase = {
         buyAt: ""
     },
     "HollowSoul.png": {
-        title: "Hollow Soul",
+        title: "Hollowed Soul",
         image: "assets/Art/HollowSoul.png",
         thumb: "assets/Art/thumbs/HollowSoul.jpg",
         date: "November 19, 2025",
