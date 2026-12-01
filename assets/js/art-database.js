@@ -217,7 +217,7 @@ var artDatabase = {
         date: "August 6, 2026",
         size: "16\"x20\"",
         award: "Honorable Mention award in Teravarna 15th Open 2026 Exhibition.",
-        portfolio: false,
+        portfolio: true,
         forSale: false,
         buyAt: ""
     },
