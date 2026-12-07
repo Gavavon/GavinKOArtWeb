@@ -870,6 +870,19 @@ footer.entry-meta .meta-in {
     padding-left: 25px;
   }
 }
+/* Contact form
+/////////////////////////////////////////////////////////////////////*/
+.contact-form .required {
+  color: #bd1550;
+}
+.contact-form .btn-action[disabled] {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.contact-status {
+  margin-top: 12px;
+  color: #bd1550;
+}
 /* Portfolio
 /////////////////////////////////////////////////////////////////////*/
 .portfolio-item {
@@ -995,6 +1008,17 @@ body.dark-mode .sidebar-left,
 body.dark-mode .sidebar-right,
 body.dark-mode .portfolio-item {
   border-color: #333333;
+}
+
+body.dark-mode .contact-form .form-control {
+  background-color: #1a1a1a;
+  border-color: #444444;
+  color: #ffffff;
+}
+
+body.dark-mode .contact-form .btn-action {
+  color: #cccccc;
+  border-color: #cccccc;
 }
 
 body.dark-mode #footer {
