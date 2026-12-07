@@ -28,7 +28,7 @@ document.addEventListener("DOMContentLoaded", function() {
             document.getElementById('header').innerHTML = data;
 
             // --- Handling the "Active" Page Link ---
-            const currentPath = window.location.pathname.split("/").pop() || 'index.html';
+            const currentPath = window.location.pathname.split("/").pop() || 'home.html';
             const navLinks = document.querySelectorAll('.navbar-nav a');
 
             navLinks.forEach(link => {
