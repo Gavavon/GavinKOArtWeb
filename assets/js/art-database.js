@@ -2,7 +2,7 @@
  * art-database.js
  * Single source of truth for painting metadata: title, image, date,
  * size, and award/ownership info. Used by modal-handler.js (award text),
- * gallery.html (full gallery), home.html (recent works), and
+ * gallery.html (full gallery), index.html (recent works), and
  * portfolio.html (pieces with `portfolio: true`).
  *
  * `portfolio` controls whether a painting is listed on portfolio.html.
@@ -20,7 +20,7 @@
  * just to show a few-hundred-pixel-wide box.
  *
  * Ordered oldest -> newest. Add new paintings to the bottom of this list;
- * "Recent Works" on home.html pulls the last 6 entries.
+ * "Recent Works" on index.html pulls the last 6 entries.
  */
 var artDatabase = {
     "NotInMySubway.png": {
