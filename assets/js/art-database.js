@@ -128,7 +128,7 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/ChildsPlay.jpg",
         date: "January 14, 2026",
         size: "20\"x20\"",
-        award: "Shown in Colors of Humanity Art Gallery 'Wet Paint' Exhibition. Finalist award in Teravarna 17th Abstract 2026 Exhibition.",
+        award: "Shown in Colors of Humanity Art Gallery 'Wet Paint' Exhibition. Finalist award in Teravarna 17th Abstract 2026 Exhibition. Merit award in Grey Cube Gallery 'Abstract Art Show' Exhibition",
         portfolio: true,
         forSale: false,
         buyAt: ""
@@ -348,8 +348,8 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/StarLiner.jpg",
         date: "November 19, 2026",
         size: "24\"x18\"",
-        award: "No current information",
-        portfolio: false,
+        award: "Shown in Art League of Long Island Member's show. Merit award in Grey Cube Gallery 'Abstract Art Show' Exhibition",
+        portfolio: true,
         forSale: false,
         buyAt: ""
     }
