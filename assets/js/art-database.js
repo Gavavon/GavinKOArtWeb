@@ -29,7 +29,9 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/NotInMySubway.jpg",
         date: "October 18, 2025",
         size: "20\"x16\"",
-        award: "Shown in Curatone 'Colors 2026' Exhibition. This painting is now privately owned",
+        award: 
+        "Shown in Curatone 'Colors 2026' Exhibition. " + 
+        "This painting is now privately owned",
         portfolio: true,
         forSale: false,
         buyAt: ""
@@ -352,7 +354,9 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/StarLiner.jpg",
         date: "November 19, 2026",
         size: "24\"x18\"",
-        award: "Shown in Art League of Long Island Members' Show. Merit award in Grey Cube Gallery 'Abstract Art Show' Exhibition",
+        award: 
+        "Shown in Art League of Long Island Members' Show. " + 
+        "Merit award in Grey Cube Gallery 'Abstract Art Show' Exhibition",
         portfolio: true,
         forSale: true,
         buyAt: ""
