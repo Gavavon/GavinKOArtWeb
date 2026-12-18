@@ -348,7 +348,7 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/StarLiner.jpg",
         date: "November 19, 2026",
         size: "24\"x18\"",
-        award: "Shown in Art League of Long Island Member's show. Merit award in Grey Cube Gallery 'Abstract Art Show' Exhibition",
+        award: "Shown in Art League of Long Island Members' Show. Merit award in Grey Cube Gallery 'Abstract Art Show' Exhibition",
         portfolio: true,
         forSale: false,
         buyAt: ""
