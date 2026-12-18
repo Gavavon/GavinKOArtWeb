@@ -130,7 +130,7 @@ var artDatabase = {
         size: "20\"x20\"",
         award: "Shown in Colors of Humanity Art Gallery 'Wet Paint' Exhibition. Finalist award in Teravarna 17th Abstract 2026 Exhibition. Merit award in Grey Cube Gallery 'Abstract Art Show' Exhibition",
         portfolio: true,
-        forSale: false,
+        forSale: true,
         buyAt: ""
     },
     "MutedShine.png": {
@@ -152,7 +152,7 @@ var artDatabase = {
         size: "14\"x18\"",
         award: "Shown in Colors of Humanity Art Gallery 'Wet Paint' Exhibition.",
         portfolio: true,
-        forSale: false,
+        forSale: true,
         buyAt: ""
     },
     "Conflict.png": {
@@ -185,7 +185,7 @@ var artDatabase = {
         size: "20\"x16\"",
         award: "No current information",
         portfolio: false,
-        forSale: false,
+        forSale: true,
         buyAt: ""
     },
     "BridgesUnbroken.png": {
@@ -207,7 +207,7 @@ var artDatabase = {
         size: "20\"x16\"",
         award: "No current information",
         portfolio: false,
-        forSale: false,
+        forSale: true,
         buyAt: ""
     },
     "DarkDistricts.png": {
@@ -229,7 +229,7 @@ var artDatabase = {
         size: "20\"x16\"",
         award: "Finalist award in Teravarna 17th Abstract 2026 Exhibition.",
         portfolio: true,
-        forSale: false,
+        forSale: true,
         buyAt: ""
     },
     "OilSpill.png": {
@@ -240,7 +240,7 @@ var artDatabase = {
         size: "16\"x20\"",
         award: "No current information",
         portfolio: false,
-        forSale: false,
+        forSale: true,
         buyAt: ""
     },
     "MixedFeelings.png": {
@@ -262,7 +262,7 @@ var artDatabase = {
         size: "20\"x16\"",
         award: "No current information",
         portfolio: false,
-        forSale: false,
+        forSale: true,
         buyAt: ""
     },
     "LinesLikeDots.png": {
@@ -273,7 +273,7 @@ var artDatabase = {
         size: "16\"x20\"",
         award: "No current information",
         portfolio: false,
-        forSale: false,
+        forSale: true,
         buyAt: ""
     },
     "GalaxyInFlames.png": {
@@ -295,7 +295,7 @@ var artDatabase = {
         size: "16\"x12\"",
         award: "No current information",
         portfolio: false,
-        forSale: false,
+        forSale: true,
         buyAt: ""
     },
     "SurfingStars.png": {
@@ -306,7 +306,7 @@ var artDatabase = {
         size: "h\"xw\"",
         award: "No current information",
         portfolio: false,
-        forSale: false,
+        forSale: true,
         buyAt: ""
     },
     "LeadAway.png": {
@@ -317,7 +317,7 @@ var artDatabase = {
         size: "h\"xw\"",
         award: "No current information",
         portfolio: false,
-        forSale: false,
+        forSale: true,
         buyAt: ""
     },
     "Sandbar.png": {
@@ -328,7 +328,7 @@ var artDatabase = {
         size: "24\"x18\"",
         award: "No current information",
         portfolio: false,
-        forSale: false,
+        forSale: true,
         buyAt: ""
     },
     "DarkerWaters.png": {
@@ -350,7 +350,7 @@ var artDatabase = {
         size: "24\"x18\"",
         award: "Shown in Art League of Long Island Members' Show. Merit award in Grey Cube Gallery 'Abstract Art Show' Exhibition",
         portfolio: true,
-        forSale: false,
+        forSale: true,
         buyAt: ""
     }
     
