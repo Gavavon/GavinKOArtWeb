@@ -128,7 +128,11 @@ var artDatabase = {
         thumb: "assets/Art/thumbs/ChildsPlay.jpg",
         date: "January 14, 2026",
         size: "20\"x20\"",
-        award: "Shown in Colors of Humanity Art Gallery 'Wet Paint' Exhibition. Finalist award in Teravarna 17th Abstract 2026 Exhibition. Merit award in Grey Cube Gallery 'Abstract Art Show' Exhibition",
+        award: 
+        "Shown in Colors of Humanity Art Gallery 'Wet Paint' Exhibition. " +
+        "Finalist award in 'Teravarna 17th Abstract' 2026 Exhibition. " + 
+        "Merit award in Grey Cube Gallery 'Abstract Art' Exhibition. " +
+        "Finalist Award in 'Ten Moir Gallery’s All Abstract' Exhibition. ",
         portfolio: true,
         forSale: true,
         buyAt: ""
